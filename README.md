@@ -255,12 +255,6 @@ checkpoint loading, and bit-stable resume behavior.
 
 ---
 
-## Built by MainbyteLabs
-
-Python tooling for electronics labs, hardware shops, and Linux-based tech teams — developed with AI, directed and tested by a working electronics technician.
-
----
-
 ## License
 
 MIT License — see `LICENSE`.
