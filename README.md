@@ -258,3 +258,4 @@ checkpoint loading, and bit-stable resume behavior.
 ## License
 
 MIT License — see `LICENSE`.
+Copyright (c) 2026 Michael Rivera
